@@ -1,0 +1,118 @@
+.footer {
+  background-color: #1AC073;
+  padding: 40px 40px 30px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  height: 50px;
+
+}
+
+.footer-logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+
+.footer-socials a {
+  margin-left: 10px;
+  display: inline-block;
+  background: white;
+  border-radius: 4px;
+  padding: 4px;
+}
+
+.footer-socials img {
+  width: 30px;
+  height: 30px;
+}
+
+.footer-divider {
+  border: none;
+  height: 1px;
+  background-color: #a3e5c9;
+  margin-top: 10px;
+}
+.footer-socials {
+  display: flex;
+  gap: 16px;
+}
+
+.social-icon {
+  width: 35px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.social-icon svg {
+  width: 120%;
+  height: 114%;
+  display: block;
+}
+
+
+.social-icon:hover {
+  transform: translateY(-2px);
+}
+
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    gap: 20px;
+  }
+
+  .footer-logo {
+    font-size: 18px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+  }
+
+  .footer-socials {
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .social-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .footer {
+    padding: 30px 20px 20px;
+  }
+}

@@ -1,0 +1,26 @@
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "C:\\Users\\gokulesh\\Downloads\\727722eucs052@skcet.ac.in"
+publishOrigin = "default"
+base = "C:\\Users\\gokulesh\\Downloads\\727722eucs052@skcet.ac.in"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
